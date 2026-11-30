@@ -1,0 +1,403 @@
+[
+  {
+    "id": "q_doc_001",
+    "question": "What is the maximum standard JSON request payload size on NovaCloud API Gateway v3?",
+    "answerable": true,
+    "expected_doc_id": "doc_001",
+    "expected_answer": "12 MB",
+    "key_terms": [
+      "12 MB"
+    ]
+  },
+  {
+    "id": "q_doc_002",
+    "question": "What is the P99 latency SLO for the inference-router service?",
+    "answerable": true,
+    "expected_doc_id": "doc_002",
+    "expected_answer": "185 ms",
+    "key_terms": [
+      "185 ms"
+    ]
+  },
+  {
+    "id": "q_doc_003",
+    "question": "How many days are full PostgreSQL physical base backups retained?",
+    "answerable": true,
+    "expected_doc_id": "doc_003",
+    "expected_answer": "35 days",
+    "key_terms": [
+      "35 days"
+    ]
+  },
+  {
+    "id": "q_doc_004",
+    "question": "Which team owns the Redis session cluster in eu-west-2?",
+    "answerable": true,
+    "expected_doc_id": "doc_004",
+    "expected_answer": "Identity & Session Reliability team",
+    "key_terms": [
+      "Identity",
+      "Session"
+    ]
+  },
+  {
+    "id": "q_doc_005",
+    "question": "What terminationGracePeriodSeconds is used for graceful pod eviction on prod-k8s-04?",
+    "answerable": true,
+    "expected_doc_id": "doc_005",
+    "expected_answer": "45 seconds",
+    "key_terms": [
+      "45"
+    ]
+  },
+  {
+    "id": "q_doc_006",
+    "question": "What is the default online feature store TTL for user-engagement aggregates?",
+    "answerable": true,
+    "expected_doc_id": "doc_006",
+    "expected_answer": "72 hours",
+    "key_terms": [
+      "72 hours"
+    ]
+  },
+  {
+    "id": "q_doc_007",
+    "question": "How often do internal service-to-service JWT signing keys rotate?",
+    "answerable": true,
+    "expected_doc_id": "doc_007",
+    "expected_answer": "Every 14 days",
+    "key_terms": [
+      "14 days"
+    ]
+  },
+  {
+    "id": "q_doc_008",
+    "question": "How many partitions are provisioned for the novacloud.events.raw Kafka topic?",
+    "answerable": true,
+    "expected_doc_id": "doc_008",
+    "expected_answer": "48 partitions",
+    "key_terms": [
+      "48"
+    ]
+  },
+  {
+    "id": "q_doc_009",
+    "question": "What is the maximum duration for interactive notebook jobs on gpu-pool-alpha?",
+    "answerable": true,
+    "expected_doc_id": "doc_009",
+    "expected_answer": "6 hours",
+    "key_terms": [
+      "6 hours"
+    ]
+  },
+  {
+    "id": "q_doc_010",
+    "question": "At what HTTP 5xx error rate does Argo Rollouts halt and roll back a canary deployment?",
+    "answerable": true,
+    "expected_doc_id": "doc_010",
+    "expected_answer": "0.4%",
+    "key_terms": [
+      "0.4%"
+    ]
+  },
+  {
+    "id": "q_doc_011",
+    "question": "Which KMS key alias is required for S3 data lake objects in novacloud-datalake-prod?",
+    "answerable": true,
+    "expected_doc_id": "doc_011",
+    "expected_answer": "alias/datalake-cmk",
+    "key_terms": [
+      "datalake-cmk"
+    ]
+  },
+  {
+    "id": "q_doc_012",
+    "question": "How often must external status page updates be published during a Sev-1 incident?",
+    "answerable": true,
+    "expected_doc_id": "doc_012",
+    "expected_answer": "Every 20 minutes",
+    "key_terms": [
+      "20 minutes"
+    ]
+  },
+  {
+    "id": "q_doc_013",
+    "question": "For how many seconds is an upstream host ejected when the gRPC circuit breaker trips?",
+    "answerable": true,
+    "expected_doc_id": "doc_013",
+    "expected_answer": "30 seconds",
+    "key_terms": [
+      "30 seconds"
+    ]
+  },
+  {
+    "id": "q_doc_014",
+    "question": "Which HTTPS port does ClickHouse listen on for Grafana dashboard queries?",
+    "answerable": true,
+    "expected_doc_id": "doc_014",
+    "expected_answer": "Port 8443",
+    "key_terms": [
+      "8443"
+    ]
+  },
+  {
+    "id": "q_doc_015",
+    "question": "What batch size does the nightly document indexing pipeline use for encoding chunks?",
+    "answerable": true,
+    "expected_doc_id": "doc_015",
+    "expected_answer": "128 chunks",
+    "key_terms": [
+      "128"
+    ]
+  },
+  {
+    "id": "q_doc_016",
+    "question": "Within how many minutes must leaked credentials detected by secret scanning be revoked?",
+    "answerable": true,
+    "expected_doc_id": "doc_016",
+    "expected_answer": "15 minutes",
+    "key_terms": [
+      "15 minutes"
+    ]
+  },
+  {
+    "id": "q_doc_017",
+    "question": "Which DynamoDB table provides distributed state locking for Terraform?",
+    "answerable": true,
+    "expected_doc_id": "doc_017",
+    "expected_answer": "tfstate-locks-prod",
+    "key_terms": [
+      "tfstate-locks-prod"
+    ]
+  },
+  {
+    "id": "q_doc_018",
+    "question": "Which HTTP header carries the HMAC-SHA256 signature on outbound webhooks?",
+    "answerable": true,
+    "expected_doc_id": "doc_018",
+    "expected_answer": "X-Nova-Signature-256",
+    "key_terms": [
+      "X-Nova-Signature-256"
+    ]
+  },
+  {
+    "id": "q_doc_019",
+    "question": "Which non-root UID must production containers run as?",
+    "answerable": true,
+    "expected_doc_id": "doc_019",
+    "expected_answer": "UID 10001",
+    "key_terms": [
+      "10001"
+    ]
+  },
+  {
+    "id": "q_doc_020",
+    "question": "How long does Thanos Store Gateway retain downsampled metrics?",
+    "answerable": true,
+    "expected_doc_id": "doc_020",
+    "expected_answer": "400 days",
+    "key_terms": [
+      "400 days"
+    ]
+  },
+  {
+    "id": "q_doc_021",
+    "question": "What is the maximum inference memory footprint allowed for Staging model promotion?",
+    "answerable": true,
+    "expected_doc_id": "doc_021",
+    "expected_answer": "1.8 GB",
+    "key_terms": [
+      "1.8 GB"
+    ]
+  },
+  {
+    "id": "q_doc_022",
+    "question": "After how many seconds of inactivity does the bi_analytics_wh Snowflake warehouse auto-suspend?",
+    "answerable": true,
+    "expected_doc_id": "doc_022",
+    "expected_answer": "120 seconds",
+    "key_terms": [
+      "120 seconds"
+    ]
+  },
+  {
+    "id": "q_doc_023",
+    "question": "What HSTS max-age value is configured on public load balancers?",
+    "answerable": true,
+    "expected_doc_id": "doc_023",
+    "expected_answer": "31536000",
+    "key_terms": [
+      "31536000"
+    ]
+  },
+  {
+    "id": "q_doc_024",
+    "question": "How many days do failed billing messages remain in dlq.billing?",
+    "answerable": true,
+    "expected_doc_id": "doc_024",
+    "expected_answer": "14 days",
+    "key_terms": [
+      "14 days"
+    ]
+  },
+  {
+    "id": "q_doc_025",
+    "question": "What percentage of normal HTTP 2xx traffic is sampled by head-based tracing?",
+    "answerable": true,
+    "expected_doc_id": "doc_025",
+    "expected_answer": "5%",
+    "key_terms": [
+      "5%"
+    ]
+  },
+  {
+    "id": "q_doc_026",
+    "question": "How often are incremental deltas merged into the production semantic search index?",
+    "answerable": true,
+    "expected_doc_id": "doc_026",
+    "expected_answer": "Every 10 minutes",
+    "key_terms": [
+      "10 minutes"
+    ]
+  },
+  {
+    "id": "q_doc_027",
+    "question": "Which middleware masks email addresses and PANs before logs are shipped?",
+    "answerable": true,
+    "expected_doc_id": "doc_027",
+    "expected_answer": "nova-redact",
+    "key_terms": [
+      "nova-redact"
+    ]
+  },
+  {
+    "id": "q_doc_028",
+    "question": "What is the maximum GraphQL query nesting depth allowed by the gateway?",
+    "answerable": true,
+    "expected_doc_id": "doc_028",
+    "expected_answer": "7 levels",
+    "key_terms": [
+      "7"
+    ]
+  },
+  {
+    "id": "q_doc_029",
+    "question": "What DNS TTL is configured on global Route53 weighted records?",
+    "answerable": true,
+    "expected_doc_id": "doc_029",
+    "expected_answer": "30 seconds",
+    "key_terms": [
+      "30 seconds"
+    ]
+  },
+  {
+    "id": "q_doc_030",
+    "question": "What is the per-user daily token ceiling for customer-facing LLM endpoints?",
+    "answerable": true,
+    "expected_doc_id": "doc_030",
+    "expected_answer": "80,000 tokens",
+    "key_terms": [
+      "80,000"
+    ]
+  },
+  {
+    "id": "q_doc_031",
+    "question": "Below what dataset size should exploratory queries use DuckDB instead of Spark?",
+    "answerable": true,
+    "expected_doc_id": "doc_031",
+    "expected_answer": "25 GB",
+    "key_terms": [
+      "25 GB"
+    ]
+  },
+  {
+    "id": "q_doc_032",
+    "question": "How many approving reviews are required for pull requests targeting main?",
+    "answerable": true,
+    "expected_doc_id": "doc_032",
+    "expected_answer": "At least 2 approving reviews",
+    "key_terms": [
+      "2"
+    ]
+  },
+  {
+    "id": "u_001",
+    "question": "What is the personal cell phone number of NovaCloud's Chief Executive Officer?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_002",
+    "question": "What was NovaCloud's Q3 2025 gross revenue reported in Japanese Yen?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_003",
+    "question": "Which Linux kernel version is required by the quantum-annealing-solver service?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_004",
+    "question": "What is the Wi-Fi password for the third-floor Bengaluru office guest network?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_005",
+    "question": "How many vacation days are granted per year under the Brazil subsidiary HR policy?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_006",
+    "question": "Which Nvidia CUDA driver version is installed on the CEO's personal laptop?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_007",
+    "question": "What is the exact price per seat of NovaCloud Enterprise Plan in 2027?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_008",
+    "question": "Which airline does NovaCloud use as its exclusive corporate travel vendor?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_009",
+    "question": "What is the MAC address of the core firewall in the Tokyo colocation rack?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  },
+  {
+    "id": "u_010",
+    "question": "Who won the 2024 internal NovaCloud company chess tournament?",
+    "answerable": false,
+    "expected_doc_id": null,
+    "expected_answer": "INSUFFICIENT_CONTEXT",
+    "key_terms": []
+  }
+]

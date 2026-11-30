@@ -1,0 +1,92 @@
+{
+  "num_docs": 120,
+  "num_eval_answerable": 32,
+  "num_eval_unanswerable": 10,
+  "chunking_ablation": [
+    {
+      "config": "Small (220 / 40)",
+      "chunk_size": 220,
+      "overlap": 40,
+      "num_chunks": 373,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "config": "Medium (550 / 100)",
+      "chunk_size": 550,
+      "overlap": 100,
+      "num_chunks": 143,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    {
+      "config": "Large (1000 / 150)",
+      "chunk_size": 1000,
+      "overlap": 150,
+      "num_chunks": 120,
+      "recall_at_1": 1.0,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    }
+  ],
+  "selected_chunking": {
+    "config": "Small (220 / 40)",
+    "chunk_size": 220,
+    "overlap": 40,
+    "num_chunks": 373,
+    "recall_at_1": 1.0,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "mrr": 1.0
+  },
+  "prompt_evaluation": {
+    "v1_basic": {
+      "retrieval_hit_at_3": 1.0,
+      "key_term_accuracy": 0.5625,
+      "mean_token_f1": 0.5554,
+      "mean_semantic_sim": 0.61,
+      "unanswerable_decline_rate": 0.0,
+      "avg_input_tokens": 234.8,
+      "avg_output_tokens": 8.4,
+      "p50_latency_ms": 498.7,
+      "p95_latency_ms": 1678.66
+    },
+    "v2_grounded": {
+      "retrieval_hit_at_3": 1.0,
+      "key_term_accuracy": 0.5625,
+      "mean_token_f1": 0.5637,
+      "mean_semantic_sim": 0.6102,
+      "unanswerable_decline_rate": 0.0,
+      "avg_input_tokens": 258.8,
+      "avg_output_tokens": 6.1,
+      "p50_latency_ms": 507.6,
+      "p95_latency_ms": 1013.74
+    },
+    "v3_strict_cited": {
+      "retrieval_hit_at_3": 1.0,
+      "key_term_accuracy": 0.6875,
+      "mean_token_f1": 0.3716,
+      "mean_semantic_sim": 0.5276,
+      "unanswerable_decline_rate": 0.7,
+      "avg_input_tokens": 267.1,
+      "avg_output_tokens": 8.4,
+      "p50_latency_ms": 488.2,
+      "p95_latency_ms": 1269.88
+    }
+  },
+  "cost_and_latency": {
+    "queries_measured": 60,
+    "p50_latency_ms": 432.92,
+    "p95_latency_ms": 1958.3,
+    "mean_latency_ms": 640.18,
+    "avg_input_tokens": 239.6,
+    "avg_output_tokens": 7.4,
+    "local_api_cost_usd": 0.0,
+    "equivalent_cloud_cost_per_query_usd": 4.08e-05
+  }
+}
